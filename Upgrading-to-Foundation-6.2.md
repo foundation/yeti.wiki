@@ -39,14 +39,16 @@ In Foundation 6.1, we introduced responsive gutters, with a migration path. With
 
 **To update your codebase:**
 
-1. In your settings file, take the value of `$grid-column-responsive-gutter` and move it to `$grid-column-gutter`.
-2. Remove `$grid-column-responsive-gutter`.
+1. In your settings file:
+  - Take the value of `$grid-column-responsive-gutter` and move it to `$grid-column-gutter`.
+  - Remove the `$grid-column-responsive-gutter` variable.
+  - At the *bottom* of the Global section, add `@include add-foundation-colors;`.
 3. Add `@include foundation-menu-icon` to your main Sass file.
 
 **To upgrade for flexbox mode:**
 
 1. In your settings file, add a variable `$global-flexbox` and set it to `true`.
-2. In your main Sass file, add `@include foundation-flex-classes` *above* `@include foundation-flex-grid`.
+2. In your main Sass file, add `@include foundation-flex-classes;` *below* all other Foundation components.
 3. If you're using the current flex grid alignment or source ordering mixins, replace them with the new generic flexbox mixins:
   - Replace `flex-grid-order()` with `flex-order()`.
   - Replace `flex-grid-row-align()` with `flex-align()`.
