@@ -35,17 +35,48 @@ gulp.task('javascript', function() {
 
 ## Sass
 
-In Foundation 6.1, we introduced responsive gutters, with a migration path. With Foundation 6.2, we're finishing the transition to responsive gutters. We also introduced two new Sass exports.
+### New Sass Export
 
-**To update your codebase:**
+We moved the CSS for `.menu-icon` out of the title bar CSS, into its own file. If you use the menu icon class, add this line to your `app.scss` file:
 
-1. In your settings file:
-  - Take the value of `$grid-column-responsive-gutter` and move it to `$grid-column-gutter`.
-  - Remove the `$grid-column-responsive-gutter` variable.
-  - At the *bottom* of the Global section, add `@include add-foundation-colors;`.
-3. Add `@include foundation-menu-icon` to your main Sass file.
+```scss
+@include foundation-menu-icon;
+```
 
-**To upgrade for flexbox mode:**
+### Responsive Gutters
+In Foundation 6.1, we introduced responsive gutters, with a migration path. With Foundation 6.2, we're finishing the transition to responsive gutters.
+
+**To update your codebase,** in your settings file:
+
+- Take the value of `$grid-column-responsive-gutter` and move it to `$grid-column-gutter`.
+- Remove the `$grid-column-responsive-gutter` variable.
+
+### Color Palette
+
+We created a new wrapper around the color variables like `$primary-color`, `$secondary-color`, and so on, called `$foundation-palette`. Adding new colors to this palette allows you to change what CSS classes buttons, callouts, labels, etc. use to change colors.
+
+```scss
+$foundation-palette: (
+  primary: #2199e8,
+  secondary: #777,
+  success: #3adb76,
+  warning: #ffae00,
+  alert: #ec5840,
+);
+```
+
+**To use the new palette variable *and* retain support for the old variable names,** add this mixin to the bottom of the "Global" section of your settings file. It'll copy the values from `$foundation-palette` into the old color variables.
+
+```scss
+$foundation-palette: (); // <-- Color variables in here
+@include add-foundation-colors;
+```
+
+### Flexbox Mode
+
+Users of the flex grid will likely want to switch their project over to flexbox mode, which converts a handful of float- and table-based components to use `display: flex` instead.
+
+**To upgrade to flexbox mode:**
 
 1. In your settings file, add a variable `$global-flexbox` and set it to `true`.
 2. In your main Sass file, add `@include foundation-flex-classes;` *below* all other Foundation components.
