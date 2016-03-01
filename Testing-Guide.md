@@ -4,6 +4,14 @@ Foundation is in the process of developing a full test suite for every CSS and J
 - [Sass Unit Tests](#sass-unit-tests)
 - [Visual Regression Tests](#visual-regression-tests)
 
+## Running the Tests
+
+There are three testing commands, one for each test suite:
+
+- `npm run test:javascript`: runs JavaScript unit tests.
+- `npm run test:sass`: runs JavaScript unit tests.
+- `npm run test:visual`: runs a BrowserSync server to view the tests in.
+
 ## JavaScript Unit Tests
 
 JavaScript unit tests are stored in the `test/javascript` folder. We use [Mocha](http://mochajs.org/) to run tests, [Chai](http://chaijs.com/) for assertions, and [Sinon](http://sinonjs.org/) for test spies and stubs.
