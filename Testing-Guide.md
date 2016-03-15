@@ -104,10 +104,23 @@ Our visual regression tests allow us to test framework features that are difficu
 
 Generally, new visual tests are created as bugs crop up. They allow us to identify bugs in an isolated environment, fix the bug, and then ensure that it doesn't come up again as other framework changes are made.
 
-Each test is a page with the minimal amount of HTML needed to do the test, and a list of expectations written underneath. For example, if you were testing the positioning of dropdown menus, you might write statements like:
+**To create a visual regression test:**
 
-> The dropdowns should open underneath the parent element.
-> On the right side, the dropdown's right side should be aligned to the right of the parent element.
-> On the left side, the dropdown's left side should be aligned to the left of the parent element.
+- With the framework files downloaded and set up, run `npm start test:visual`. Your browser will open a tab with all of the current test files.
+- Create a new HTML file in the folder for the component you're testing. (Or create a new folder if it doens't exist yet.)
+- Replace the placeholder title with your own title of the format `<h1>Component Name: Feature Name`.
+- Below the title, write out the feature of the component being tested, and *the expected behavior*. Others who come to your test later should be able to understand what exactly they're testing.
+- Copy the contents of `test/visual/_template.html` into your new file. This is boilerplate code that loads in the needed CSS and JavaScript.
+  - If you need to test flexbox mode, change the stylesheet in the `<link>` tag to `foundation-flex.css`.
+  - If you need to test right-to-left mode, change the stylesheet to `foundation-rtl.css`.
+- Add the required HTML for the issue. *Use the least amount of code needed to recreate the bug.*
+  - To add extra CSS, put it in a `<style>` tag.
+  - To add extra JavaScript, put it in a `<script>` tag.
+
+Here's an example of an explanation of intended behavior of a component:
+
+- The dropdowns should open underneath the parent element.
+- On the right side, the dropdown's right side should be aligned to the right of the parent element.
+- On the left side, the dropdown's left side should be aligned to the left of the parent element.
 
 For an example, check out one of the tests for [responsive menu classes](https://github.com/zurb/foundation-sites/blob/develop/test/visual/responsive-menu/responsive-menu-left-dropdown.html) which have a lot of specific requirements.
