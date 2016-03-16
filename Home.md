@@ -15,3 +15,5 @@ How to edit the content and structure of the Foundation documentation.
 ## Upgrade Guides
 
 ### [Foundation 6.2](Upgrading-to-Foundation-6.2)
+
+Foundation 6.2 introduced ES2015 support, more flexbox components, and some changes to Sass variables.
