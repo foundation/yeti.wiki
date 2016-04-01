@@ -1,6 +1,6 @@
 The documentation relies on two codebases to be produced:
 
-- [Supercollider](https://github.com/gakimball/supercollider), which processes each documentation page and converts it to HTML.
+- [Supercollider](https://github.com/zurb/supercollider), which processes each documentation page and converts it to HTML.
 - [foundation-docs](https://github.com/zurb/foundation-docs), which includes all of the CSS for the documentation, and a set of Handlebars helpers used to render the documentation pages.
 
 ## Editing Pages
