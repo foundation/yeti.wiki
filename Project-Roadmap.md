@@ -13,6 +13,8 @@ Here are new features we want to tackle for version 6.3 and beyond of Foundation
 - **Dropdown:** [Prevent auto-resizing](https://github.com/zurb/foundation-sites/issues/8116)
 - **Reveal:** [Back button](https://github.com/zurb/foundation-sites/issues/7606)
 
+- Interchange - bandwidth detection
+
 ### Ecosystem
 
 - [UMD Support](https://github.com/zurb/foundation-sites/issues/8417)
