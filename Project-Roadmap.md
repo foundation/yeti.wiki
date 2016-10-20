@@ -23,6 +23,8 @@ Left To Do:
 
 **Agenda:**
 
+*jQuery 3.0+ update*
+
 1. Tabs Deep Linking (+ unit testing)
 2. Accordion deep linking (+ unit testing) 
 3. Responsive accordion (+ unit testing) 
