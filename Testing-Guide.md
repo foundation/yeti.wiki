@@ -106,7 +106,7 @@ Generally, new visual tests are created as bugs crop up. They allow us to identi
 
 **To create a visual regression test:**
 
-- With the framework files downloaded and set up, run `npm start test:visual`. Your browser will open a tab with all of the current test files.
+- With the framework files downloaded and set up, run `npm run test:visual`. Your browser will open a tab with all of the current test files.
 - Create a new HTML file in the folder for the component you're testing. (Or create a new folder if it doens't exist yet.)
 - Replace the placeholder title with your own title of the format `<h1>Component Name: Feature Name`.
 - Below the title, write out the feature of the component being tested, and *the expected behavior*. Others who come to your test later should be able to understand what exactly they're testing.
