@@ -18,7 +18,7 @@ Left To Do:
 1. Catch up on PRs
 2. QA For Release
 
-## 6.3: RC 11/24, Full Release 12/8(tentative)
+## 6.3: RC 11/24, Full Release 12/15
 **Narrative:** Expand the usability and options of tabs and accordions, especially on mobile and keyboard devices.
 
 **Agenda:**
