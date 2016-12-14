@@ -1,25 +1,7 @@
 # Foundation For Sites Roadmap
 
-## 6.2.4: RC 10/06, Full Release 10/20
-
-
-**Release Name: Mimas**
-
-<img width="100" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Mimas_Cassini.jpg/1280px-Mimas_Cassini.jpg"></img>
-
-Mimas is a moon of Saturn which was discovered in 1789 by William Herschel. It is named after Mimas, a son of Gaia in Greek mythology, and is also designated Saturn I.
-With a diameter of 396 kilometres (246 mi) it is the smallest astronomical body that is known to be rounded in shape because of self-gravitation.
-
-
-**Narrative:**  Improve keyboard-based accessibility throughout the framework.
-
-Left To Do:
-
-1. Catch up on PRs
-2. QA For Release
-
 ## 6.3: RC 11/24, Full Release 12/15
-**Narrative:** Expand the usability and options of tabs and accordions, especially on mobile and keyboard devices.
+**Narrative:** Expand the usability and options of tabs and accordions, especially on mobile and keyboard devices. Bring in Cards, new Off-canvas, Type updates, and tons of bug fixes.
 
 **Agenda:**
 
@@ -27,13 +9,16 @@ Left To Do:
 
 1. Tabs Deep Linking (+ unit testing)
 2. Accordion deep linking (+ unit testing) 
-3. Responsive accordion (+ unit testing) 
+3. Responsive accordion to tabs (+ unit testing) 
 4. Cards (+ unit testing)
 5. Drilldown responsive heights (+ unit testing)
 6. Keyboard and other ARIA improvements
 7. (optional) Vertical Rhythm Mode
-8. Joyride
-9. QA For Release
+8. New Off-canvas
+9. Mutation observers in things like reveal modals, sticky bars, equalizer, and more
+10. Print Styling
+11. Flexbox helper classes
+12. QA For Release
 
 
 ## 6.3.1: RC 1/19, Full Release 2/2 (tentative)
