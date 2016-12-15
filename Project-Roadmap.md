@@ -51,7 +51,8 @@
 3. Yeoman Generator
 4. Backport Apps grid into Sites
 5. Backport Panel into Sites
-6. Unify motion-ui integration across all components.
+6. Rework Menus (https://github.com/zurb/foundation-sites/issues/9421)
+7. Unify motion-ui integration across all components.
 
 ## 6.5: Tentative Date: July
 **Narrative:** Pluggable Building Blocks:  Enable building and importing compound components (e.g. cards or full navbars) that automatically fit your design.
