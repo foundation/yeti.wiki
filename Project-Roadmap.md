@@ -20,6 +20,7 @@
 11. Flexbox helper classes
 12. QA For Release
 
+---
 
 ## 6.3.1: RC 1/19, Full Release 2/2 (tentative)
 **Narrative:**  Additional functionality and bug fixes for the most commonly used Javascript components.
@@ -33,11 +34,7 @@
 5. Fix template issues 
 6. QA For Release
 
-
-### Migration
-
-$card-margin variable is now $card-margin-bottom
-
+---
 
 ## 6.3.2: Tentative Date: Feb/March
 **Narrative:** Unifying lifecycle and event handling across all javascript plugins
@@ -45,6 +42,8 @@ $card-margin variable is now $card-margin-bottom
 **Agenda:**
 1. Unified events
 2. Unified callback/lifecycle hooks
+
+---
 
 ## 6.4: Tentative Date: May
 **Narrative:** Moving Apps-specific components into Sites to pave the way for Foundation Everywhere.
@@ -58,6 +57,12 @@ $card-margin variable is now $card-margin-bottom
 5. Backport Panel into Sites
 6. Rework Menus (https://github.com/zurb/foundation-sites/issues/9421)
 7. Unify motion-ui integration across all components.
+
+### Migration
+
+$card-margin variable is now $card-margin-bottom
+
+---
 
 ## 6.5: Tentative Date: July
 **Narrative:** Pluggable Building Blocks:  Enable building and importing compound components (e.g. cards or full navbars) that automatically fit your design.
