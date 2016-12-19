@@ -34,6 +34,11 @@
 6. QA For Release
 
 
+### Migration
+
+$card-margin variable is now $card-margin-bottom
+
+
 ## 6.3.2: Tentative Date: Feb/March
 **Narrative:** Unifying lifecycle and event handling across all javascript plugins
 
