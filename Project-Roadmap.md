@@ -51,7 +51,7 @@
 **Agenda:**
 
 1. Clearing (https://github.com/zurb/foundation-sites/issues/7823)
-2. ES2015 (ES6) Module dependencies
+2. ES2015 (ES6) Module dependencies (https://github.com/zurb/foundation-sites/issues/9438)
 3. Yeoman Generator
 4. Backport Apps grid into Sites (https://github.com/zurb/foundation-sites/pull/9487)
 5. Backport Panel into Sites (tied into the above)
