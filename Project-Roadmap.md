@@ -74,7 +74,7 @@ $card-margin variable is now $card-margin-bottom
 3. Update Foundation CLI to enable importing building blocks.
 
 
-## 7.0 Considerations
+## 7.0 (November 2017)
 
 1. CSS Architecture rework (ITCSS)
 2. JS rework to eliminate jQuery dependency, separate view layer from logic to make it easier to plug into frameworks
