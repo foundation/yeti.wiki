@@ -76,7 +76,7 @@ $card-margin variable is now $card-margin-bottom
 
 ## 7.0 (November 2017)
 
-1. CSS Architecture rework (ITCSS)
+1. CSS Architecture rework (ITCSS + SMACSS)
 2. JS rework to eliminate jQuery dependency, separate view layer from logic to make it easier to plug into frameworks
 
 **The future:  Foundation Everywhere**
