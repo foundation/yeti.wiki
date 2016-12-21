@@ -50,11 +50,11 @@
 
 **Agenda:**
 
-1. Clearing
+1. Clearing (https://github.com/zurb/foundation-sites/issues/7823)
 2. ES2015 (ES6) Module dependencies
 3. Yeoman Generator
-4. Backport Apps grid into Sites
-5. Backport Panel into Sites
+4. Backport Apps grid into Sites (https://github.com/zurb/foundation-sites/pull/9487)
+5. Backport Panel into Sites (tied into the above)
 6. Rework Menus (https://github.com/zurb/foundation-sites/issues/9421)
 7. Unify motion-ui integration across all components.
 
@@ -75,6 +75,9 @@ $card-margin variable is now $card-margin-bottom
 
 
 ## 7.0 Considerations
+
+1. CSS Architecture rework (ITCSS)
+2. JS rework to eliminate jQuery dependency, separate view layer from logic to make it easier to plug into frameworks
 
 **The future:  Foundation Everywhere**
 
