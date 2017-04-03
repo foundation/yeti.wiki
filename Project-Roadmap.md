@@ -50,13 +50,12 @@
 
 **Agenda:**
 
-1. Clearing (https://github.com/zurb/foundation-sites/issues/7823)
-2. ES2015 (ES6) Module dependencies (https://github.com/zurb/foundation-sites/issues/9438)
-3. Yeoman Generator
-4. Backport Apps grid into Sites (https://github.com/zurb/foundation-sites/pull/9487)
-5. Backport Panel into Sites (tied into the above)
+1. ES2015 (ES6) Module dependencies (https://github.com/zurb/foundation-sites/issues/9438) 
+2. Backport Apps grid into Sites (https://github.com/zurb/foundation-sites/pull/9487)
+3. Backport Panel into Sites (tied into the above)
+4. Default flex mode
+5. CSS-grid based grid
 6. Rework Menus (https://github.com/zurb/foundation-sites/issues/9421)
-7. Unify motion-ui integration across all components.
 
 ### Migration
 
@@ -69,9 +68,10 @@ $card-margin variable is now $card-margin-bottom
 
 **Agenda:** 
 
-1. Specification for building blocks to make them ‘automatically’ fit your design 
-2. Building Block site refresh
-3. Update Foundation CLI to enable importing building blocks.
+1. Unify motion-ui integration across all components.
+2. Clearing (https://github.com/zurb/foundation-sites/issues/7823)
+3. Yeoman Generator
+
 
 
 ## 7.0 (November 2017)
