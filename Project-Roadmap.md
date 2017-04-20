@@ -79,6 +79,10 @@ $card-margin variable is now $card-margin-bottom
 1. CSS Architecture rework (ITCSS + SMACSS)
 2. JS rework to eliminate jQuery dependency, separate view layer from logic to make it easier to plug into frameworks
 
+Additional notes:
+
+1. Remove IE9 and IE10 support.
+
 **The future:  Foundation Everywhere**
 
 We don’t think Foundation should pick a javascript framework, rather it should be accessible in every framework.  This is learning from challenges and mistakes made while making Foundation for Apps.  We believe we should be supporting common Apps use cases but not "picking a winner" in terms of JavaScript framework. Instead we should work with the community to achieve high quality integrations in every framework.
