@@ -92,6 +92,7 @@ We don’t think Foundation should pick a javascript framework, rather it should
 3. Ember.js -- Exists
 4. Angular 2/4
 5. Polymer
+6. Vue.js
 
 
 ## Other Things to Investigate/Schedule
