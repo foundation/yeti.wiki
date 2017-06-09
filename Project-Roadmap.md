@@ -45,17 +45,16 @@
 
 ---
 
-## 6.4: Tentative Date: May
+## 6.4: 6/27
 **Narrative:** Moving Apps-specific components into Sites to pave the way for Foundation Everywhere.
 
 **Agenda:**
 
 1. ES2015 (ES6) Module dependencies (https://github.com/zurb/foundation-sites/issues/9438) 
-2. Backport Apps grid into Sites (https://github.com/zurb/foundation-sites/pull/9487)
-3. Backport Panel into Sites (tied into the above)
+2. XY Grid 
+3. Prototyping Helpers
 4. Default flex mode
-5. CSS-grid based grid
-6. Rework Menus (https://github.com/zurb/foundation-sites/issues/9421)
+5. Rework Menus (https://github.com/zurb/foundation-sites/issues/9421)
 
 ### Migration
 
