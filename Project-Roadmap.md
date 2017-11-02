@@ -62,7 +62,7 @@ $card-margin variable is now $card-margin-bottom
 
 ---
 
-## 6.5: Tentative Date: July
+## 6.5: Tentative Date: Feb 2018
 **Narrative:** Pluggable Building Blocks:  Enable building and importing compound components (e.g. cards or full navbars) that automatically fit your design.
 
 **Agenda:** 
@@ -73,7 +73,7 @@ $card-margin variable is now $card-margin-bottom
 
 
 
-## 7.0 (November 2017)
+## 7.0 (2018)
 
 1. CSS Architecture rework (ITCSS + SMACSS)
 2. JS rework to eliminate jQuery dependency, separate view layer from logic to make it easier to plug into frameworks
