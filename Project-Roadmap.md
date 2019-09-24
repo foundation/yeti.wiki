@@ -1,6 +1,6 @@
 # Foundation For Sites Roadmap
 
-## 7.0 (2018-2019)
+## 7.0 (2019-2020)
 
 1. CSS Architecture rework (ITCSS + SMACSS)
 2. JS rework to eliminate jQuery dependency, separate view layer from logic to make it easier to plug into frameworks
